@@ -1,5 +1,5 @@
 (function () {
-  const TARGET = new Date("2026-10-12T09:10:00+09:00");
+  const TARGET = new Date("2027-01-02T08:00:00+09:00");
   const root = document.getElementById("countdown");
 
   function pad(n) {
@@ -19,7 +19,7 @@
         '<div class="unit"><span class="num">00</span><span class="u">分</span></div>' +
         '<span class="colon">:</span>' +
         '<div class="unit"><span class="num">00</span><span class="u">秒</span></div>';
-      root.setAttribute("aria-label", "出雲駅伝はスタート済みです");
+      root.setAttribute("aria-label", "箱根駅伝往路はスタート済みです");
       return;
     }
     const total = Math.floor(diff / 1000);
@@ -37,7 +37,7 @@
       '<div class="unit"><span class="num">' + pad(secs) + '</span><span class="u">秒</span></div>';
     root.setAttribute(
       "aria-label",
-      "出雲駅伝まであと" + days + "日" + hours + "時間" + mins + "分" + secs + "秒"
+      "箱根駅伝往路まであと" + days + "日" + hours + "時間" + mins + "分" + secs + "秒"
     );
   }
 

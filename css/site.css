@@ -115,6 +115,11 @@ img { max-width: 100%; display: block; }
     radial-gradient(900px 420px at 82% 18%, rgba(255, 45, 120, .32), transparent 58%),
     linear-gradient(180deg, rgba(9, 8, 11, .18) 0%, rgba(9, 8, 11, .78) 62%, #09080b 100%);
 }
+.hero--hakone .hero__veil {
+  background:
+    radial-gradient(900px 420px at 78% 12%, rgba(255, 45, 120, .26), transparent 58%),
+    linear-gradient(180deg, rgba(9, 8, 11, .22) 0%, rgba(9, 8, 11, .62) 52%, #09080b 100%);
+}
 .hero-svg {
   position: absolute;
   width: 0;
